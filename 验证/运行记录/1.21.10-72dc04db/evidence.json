@@ -1,0 +1,14 @@
+{
+  "version": "1.21.10",
+  "jar": "源码/dist/mob-possession-1.21.10-1.0.6.jar",
+  "run_directory": "验证/运行记录/1.21.10-72dc04db",
+  "input_transport": "Minecraft GLFW key callback",
+  "jar_sha256": "61b569ef2f6450f4753ab34de4ac06d5d7112dce1d1a9e5f1d1d0788701de80e",
+  "server_connection": "passed",
+  "smoke": {
+    "possession": "passed",
+    "movement_blocks": 2.9825,
+    "position_mode_and_invulnerability_restored": true
+  },
+  "status": "passed"
+}

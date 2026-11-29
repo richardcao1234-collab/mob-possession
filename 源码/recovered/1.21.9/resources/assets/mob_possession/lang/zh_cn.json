@@ -1,0 +1,11 @@
+{
+	"key.category.mob_possession.controls": "生物附身",
+	"key.mob_possession.possess": "附身 / 退出附身",
+	"key.mob_possession.secondary_ability": "生物次要能力",
+	"message.mob_possession.no_target": "§c请对准 24 格内的一个生物",
+	"message.mob_possession.invalid_target": "§c目标不是可控制的生物",
+	"message.mob_possession.too_far": "§c目标太远或被方块遮挡",
+	"message.mob_possession.already_controlled": "§c该生物已被其他玩家控制",
+	"message.mob_possession.started": "§a已附身：%s  §7（按 R 退出）",
+	"message.mob_possession.stopped": "§e已退出附身"
+}

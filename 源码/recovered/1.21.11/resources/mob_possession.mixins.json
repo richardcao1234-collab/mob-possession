@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "dev.mobpossession.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MobMixin",
+		"PlayerMixin",
+		"NautilusInvoker",
+		"RavagerInvoker",
+		"ShulkerInvoker",
+		"SkeletonInvoker",
+		"GuardianInvoker",
+		"EnderDragonPossessionMixin"
+	],
+	"client": [
+		"PossessionCrosshairMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

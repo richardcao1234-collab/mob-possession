@@ -1,0 +1,472 @@
+{
+  "status": "passed",
+  "expected": 90,
+  "observed": 90,
+  "passed": 90,
+  "failed": 0,
+  "missing": [],
+  "unexpected": [],
+  "results": [
+    {
+      "id": "minecraft:allay",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:armadillo",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:axolotl",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:bat",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:bee",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:blaze",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:bogged",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:breeze",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:camel",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:camel_husk",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:cat",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:cave_spider",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:chicken",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:cod",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:copper_golem",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:cow",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:creaking",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:creeper",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:dolphin",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:donkey",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:drowned",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:elder_guardian",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:enderman",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:endermite",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:evoker",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:fox",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:frog",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:ghast",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:giant",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:glow_squid",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:goat",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:guardian",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:happy_ghast",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:hoglin",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:horse",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:husk",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:illusioner",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:iron_golem",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:llama",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:magma_cube",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:mooshroom",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:mule",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:nautilus",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:ocelot",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:panda",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:parched",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:parrot",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:phantom",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:pig",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:piglin",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:piglin_brute",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:pillager",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:polar_bear",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:pufferfish",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:rabbit",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:ravager",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:salmon",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:sheep",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:shulker",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:silverfish",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:skeleton",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:skeleton_horse",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:slime",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:sniffer",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:snow_golem",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:spider",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:squid",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:stray",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:strider",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:sulfur_cube",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:tadpole",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:trader_llama",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:turtle",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:vex",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:villager",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:vindicator",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:wandering_trader",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:warden",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:witch",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:wither",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:wither_skeleton",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:wolf",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zoglin",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zombie",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zombie_horse",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zombie_nautilus",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zombie_villager",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "id": "minecraft:zombified_piglin",
+      "status": "passed",
+      "failure": null
+    }
+  ],
+  "error": null,
+  "runner": {
+    "started_at": "2026-11-29T08:26:19.780629+00:00",
+    "version": "26.3",
+    "client_name": "RosterVerifier",
+    "candidate_jar": "源码/dist/mob-possession-26.3-1.0.6.jar",
+    "run_directory": "验证/运行记录/26.3-registry-b22802e9",
+    "candidate_sha256": "0b31d6de9c2546c8c2167c6d5930dca26d785bb5350a3f1acb4db7da338c28a9",
+    "status": "passed",
+    "finished_at": "2026-11-29T08:27:57.668624+00:00"
+  }
+}

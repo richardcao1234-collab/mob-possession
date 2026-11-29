@@ -1,0 +1,255 @@
+{
+  "version": "26.3",
+  "jar_sha256": "0b31d6de9c2546c8c2167c6d5930dca26d785bb5350a3f1acb4db7da338c28a9",
+  "real_key_smoke": {
+    "possession": "passed",
+    "movement_blocks": 2.7452,
+    "position_mode_and_invulnerability_restored": true,
+    "report": "验证/26.3复核与双客户端.json"
+  },
+  "real_key_advanced": [
+    {
+      "test": "pig_ground_movement",
+      "status": "passed",
+      "evidence": "pig: W moved 3.015 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "cod_swim_up",
+      "status": "passed",
+      "evidence": "cod: SPACE moved 4.812 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "blaze_fly_up",
+      "status": "passed",
+      "evidence": "blaze: SPACE moved 0.494 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "happy_ghast_fly_up",
+      "status": "passed",
+      "evidence": "happy_ghast: SPACE moved 0.743 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "copper_golem_walk",
+      "status": "passed",
+      "evidence": "copper_golem: W moved 2.283 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "nautilus_swim_up",
+      "status": "passed",
+      "evidence": "nautilus: SPACE moved 7.853 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "zombie_nautilus_swim_up",
+      "status": "passed",
+      "evidence": "zombie_nautilus: SPACE moved 8.156 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "ender_dragon_fly_up",
+      "status": "passed",
+      "evidence": "ender_dragon: SPACE moved 5.471 blocks while mounted",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "zombie_ai_pauses_and_resumes",
+      "status": "passed",
+      "evidence": "villager health remained 20.0f when possessed and became 17.0f after release",
+      "report": "验证/26.3复核与双客户端.json"
+    },
+    {
+      "test": "creeper_primary_fuse",
+      "status": "passed",
+      "evidence": "real primary ability input set the native ignited flag",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "skeleton_primary_arrow",
+      "status": "passed",
+      "evidence": "possessed skeleton fired an arrow, motion [0.0d, 0.0d, 0.0d]",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "sulfur_cube_absorb_and_eject",
+      "status": "passed",
+      "evidence": "right click absorbed blue ice into the native body slot; G ejected the same item",
+      "report": "验证/26.3复核与双客户端.json"
+    },
+    {
+      "test": "restore_player_on_target_death",
+      "status": "passed",
+      "evidence": "survival, position (400.5, 204.0, 400.5), and invulnerability matched the original state",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "frog_tongue_edible_slime",
+      "status": "passed",
+      "evidence": "the possessed frog ate an in-range size-one slime on primary input",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "frog_tongue_rejects_medium_slime",
+      "status": "passed",
+      "evidence": "an in-range size-two slime remained untouched at 4.0f health after primary input",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "guardian_charged_beam",
+      "status": "passed",
+      "evidence": "guardian applied delayed beam damage: 14.0f -> 8.0f",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "elder_guardian_charged_beam",
+      "status": "passed",
+      "evidence": "elder_guardian applied delayed beam damage: 14.0f -> 6.0f",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "guardian_beam_cancels_on_release",
+      "status": "passed",
+      "evidence": "release while charging kept prey health at 14.0f beyond the native attack duration",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "armadillo_roll_water",
+      "status": "passed",
+      "evidence": "dry input rolled it up, entering water unrolled it, and wet input kept it idle",
+      "report": "验证/26.3复核与双客户端.json"
+    },
+    {
+      "test": "armadillo_roll_lava",
+      "status": "passed",
+      "evidence": "dry input rolled it up, entering lava unrolled it, and wet input kept it idle",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "frog_repeated_long_jump",
+      "status": "passed",
+      "evidence": "frog took off, landed, and repeated: horizontal distances [3.48, 3.9] blocks",
+      "report": "验证/26.3复核与双客户端.json"
+    },
+    {
+      "test": "goat_repeated_long_jump",
+      "status": "passed",
+      "evidence": "goat took off, landed, and repeated: horizontal distances [4.44, 4.73] blocks",
+      "report": "验证/26.3复核与双客户端.json"
+    },
+    {
+      "test": "resting_bat_takes_flight",
+      "status": "passed",
+      "evidence": "native rest flags cleared, the bat flew from its ceiling position and rose 2.99 blocks",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "nautilus_native_dash_cooldown",
+      "status": "passed",
+      "evidence": "nautilus east vx=0.02; reverse during cooldown vx=0.00; west after cooldown vx=-0.01",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    },
+    {
+      "test": "zombie_nautilus_native_dash_cooldown",
+      "status": "passed",
+      "evidence": "zombie_nautilus east vx=0.02; reverse during cooldown vx=0.00; west after cooldown vx=-0.01",
+      "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+    }
+  ],
+  "real_key_roster_subset": {
+    "passed": 57,
+    "entity_ids": [
+      "allay",
+      "armadillo",
+      "axolotl",
+      "bat",
+      "bee",
+      "blaze",
+      "bogged",
+      "breeze",
+      "camel",
+      "camel_husk",
+      "cat",
+      "cave_spider",
+      "chicken",
+      "cod",
+      "copper_golem",
+      "cow",
+      "creaking",
+      "creeper",
+      "dolphin",
+      "donkey",
+      "drowned",
+      "elder_guardian",
+      "enderman",
+      "endermite",
+      "ender_dragon",
+      "evoker",
+      "fox",
+      "frog",
+      "ghast",
+      "giant",
+      "glow_squid",
+      "goat",
+      "guardian",
+      "happy_ghast",
+      "hoglin",
+      "horse",
+      "husk",
+      "illusioner",
+      "iron_golem",
+      "llama",
+      "magma_cube",
+      "mooshroom",
+      "mule",
+      "nautilus",
+      "ocelot",
+      "panda",
+      "parched",
+      "parrot",
+      "phantom",
+      "pig",
+      "piglin",
+      "piglin_brute",
+      "pillager",
+      "polar_bear",
+      "pufferfish",
+      "rabbit",
+      "ravager"
+    ],
+    "report": "验证/运行记录/26.3-71a79a2b/evidence.json"
+  },
+  "dedicated_real_client_registry": {
+    "passed": 90,
+    "total": 90,
+    "report": "验证/26.3注册表实测.json"
+  },
+  "dedicated_two_client_sessions": {
+    "scenarios": [
+      {
+        "name": "second_client_contention",
+        "status": "passed",
+        "failure": null
+      },
+      {
+        "name": "cross_dimension_restoration",
+        "status": "passed",
+        "failure": null
+      },
+      {
+        "name": "target_death_restoration",
+        "status": "passed",
+        "failure": null
+      },
+      {
+        "name": "real_client_disconnect_and_reacquisition",
+        "status": "passed",
+        "failure": null
+      }
+    ],
+    "report": "验证/26.3会话服务端实测.json"
+  }
+}

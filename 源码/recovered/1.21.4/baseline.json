@@ -1,0 +1,10 @@
+{
+  "original": "mob-possession-1.21.4-1.0.5.jar",
+  "release_url": "https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.4-1.0.5.jar",
+  "sha256": "7f899dfea9e7cde7f6138043950aeddf465e0f5f9d5436e34a7b4a205fe0dc3e",
+  "minecraft_predicate": "1.21.4",
+  "java_predicate": ">=21",
+  "loader_predicate": ">=0.16.0",
+  "source_file_count": 14,
+  "decompiler": "Vineflower 1.12.0"
+}

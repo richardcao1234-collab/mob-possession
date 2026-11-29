@@ -1,0 +1,17 @@
+# Local game runtimes, build artifacts and test logs
+.DS_Store
+__pycache__/
+*.pyc
+*.jar
+*.log
+*.part
+/源码/baseline/
+/源码/build/
+/源码/dist/
+/源码/.build-cache/
+/26.3移植/build/
+/验证/.runtime-cache/
+/验证/registry-probe/build/
+/验证/session-probe/build/
+/验证/运行记录/*/*
+!/验证/运行记录/*/evidence.json

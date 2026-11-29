@@ -1,0 +1,424 @@
+{
+  "version": "26.3",
+  "jar": "源码/dist/mob-possession-26.3-1.0.6.jar",
+  "run_directory": "验证/运行记录/26.3-71a79a2b",
+  "input_transport": "Minecraft SDL KeyboardHandler",
+  "jar_sha256": "0b31d6de9c2546c8c2167c6d5930dca26d785bb5350a3f1acb4db7da338c28a9",
+  "server_connection": "passed",
+  "smoke": {
+    "status": "failed",
+    "evidence": "The game did not mount the targeted cow after pressing R"
+  },
+  "advanced": [
+    {
+      "test": "pig_ground_movement",
+      "status": "passed",
+      "evidence": "pig: W moved 3.015 blocks while mounted"
+    },
+    {
+      "test": "cod_swim_up",
+      "status": "passed",
+      "evidence": "cod: SPACE moved 4.812 blocks while mounted"
+    },
+    {
+      "test": "blaze_fly_up",
+      "status": "passed",
+      "evidence": "blaze: SPACE moved 0.494 blocks while mounted"
+    },
+    {
+      "test": "happy_ghast_fly_up",
+      "status": "passed",
+      "evidence": "happy_ghast: SPACE moved 0.743 blocks while mounted"
+    },
+    {
+      "test": "copper_golem_walk",
+      "status": "passed",
+      "evidence": "copper_golem: W moved 2.283 blocks while mounted"
+    },
+    {
+      "test": "nautilus_swim_up",
+      "status": "passed",
+      "evidence": "nautilus: SPACE moved 7.853 blocks while mounted"
+    },
+    {
+      "test": "zombie_nautilus_swim_up",
+      "status": "passed",
+      "evidence": "zombie_nautilus: SPACE moved 8.156 blocks while mounted"
+    },
+    {
+      "test": "ender_dragon_fly_up",
+      "status": "passed",
+      "evidence": "ender_dragon: SPACE moved 5.471 blocks while mounted"
+    },
+    {
+      "test": "zombie_ai_pauses_and_resumes",
+      "status": "failed",
+      "evidence": "Released zombie did not resume the native attack on a nearby villager"
+    },
+    {
+      "test": "creeper_primary_fuse",
+      "status": "passed",
+      "evidence": "real primary ability input set the native ignited flag"
+    },
+    {
+      "test": "skeleton_primary_arrow",
+      "status": "passed",
+      "evidence": "possessed skeleton fired an arrow, motion [0.0d, 0.0d, 0.0d]"
+    },
+    {
+      "test": "sulfur_cube_absorb_and_eject",
+      "status": "failed",
+      "evidence": "Sulfur cube cleared the block without dropping the blue-ice item"
+    },
+    {
+      "test": "restore_player_on_target_death",
+      "status": "passed",
+      "evidence": "survival, position (400.5, 204.0, 400.5), and invulnerability matched the original state"
+    },
+    {
+      "test": "frog_tongue_edible_slime",
+      "status": "passed",
+      "evidence": "the possessed frog ate an in-range size-one slime on primary input"
+    },
+    {
+      "test": "frog_tongue_rejects_medium_slime",
+      "status": "passed",
+      "evidence": "an in-range size-two slime remained untouched at 4.0f health after primary input"
+    },
+    {
+      "test": "guardian_charged_beam",
+      "status": "passed",
+      "evidence": "guardian applied delayed beam damage: 14.0f -> 8.0f"
+    },
+    {
+      "test": "elder_guardian_charged_beam",
+      "status": "passed",
+      "evidence": "elder_guardian applied delayed beam damage: 14.0f -> 6.0f"
+    },
+    {
+      "test": "guardian_beam_cancels_on_release",
+      "status": "passed",
+      "evidence": "release while charging kept prey health at 14.0f beyond the native attack duration"
+    },
+    {
+      "test": "armadillo_roll_water",
+      "status": "failed",
+      "evidence": "Dry armadillo did not roll up: idle"
+    },
+    {
+      "test": "armadillo_roll_lava",
+      "status": "passed",
+      "evidence": "dry input rolled it up, entering lava unrolled it, and wet input kept it idle"
+    },
+    {
+      "test": "frog_repeated_long_jump",
+      "status": "failed",
+      "evidence": "frog jump 1 moved only 0.00 horizontal blocks"
+    },
+    {
+      "test": "goat_repeated_long_jump",
+      "status": "failed",
+      "evidence": "goat jump 1 moved only 0.00 horizontal blocks"
+    },
+    {
+      "test": "resting_bat_takes_flight",
+      "status": "passed",
+      "evidence": "native rest flags cleared, the bat flew from its ceiling position and rose 2.99 blocks"
+    },
+    {
+      "test": "nautilus_native_dash_cooldown",
+      "status": "passed",
+      "evidence": "nautilus east vx=0.02; reverse during cooldown vx=0.00; west after cooldown vx=-0.01"
+    },
+    {
+      "test": "zombie_nautilus_native_dash_cooldown",
+      "status": "passed",
+      "evidence": "zombie_nautilus east vx=0.02; reverse during cooldown vx=0.00; west after cooldown vx=-0.01"
+    },
+    {
+      "test": "roster/allay",
+      "status": "passed",
+      "evidence": "real R key established and released allay through the tagged server-side mount"
+    },
+    {
+      "test": "roster/armadillo",
+      "status": "passed",
+      "evidence": "real R key established and released armadillo through the tagged server-side mount"
+    },
+    {
+      "test": "roster/axolotl",
+      "status": "passed",
+      "evidence": "real R key established and released axolotl through the tagged server-side mount"
+    },
+    {
+      "test": "roster/bat",
+      "status": "passed",
+      "evidence": "real R key established and released bat through the tagged server-side mount"
+    },
+    {
+      "test": "roster/bee",
+      "status": "passed",
+      "evidence": "real R key established and released bee through the tagged server-side mount"
+    },
+    {
+      "test": "roster/blaze",
+      "status": "passed",
+      "evidence": "real R key established and released blaze through the tagged server-side mount"
+    },
+    {
+      "test": "roster/bogged",
+      "status": "passed",
+      "evidence": "real R key established and released bogged through the tagged server-side mount"
+    },
+    {
+      "test": "roster/breeze",
+      "status": "passed",
+      "evidence": "real R key established and released breeze through the tagged server-side mount"
+    },
+    {
+      "test": "roster/camel",
+      "status": "passed",
+      "evidence": "real R key established and released camel through the tagged server-side mount"
+    },
+    {
+      "test": "roster/camel_husk",
+      "status": "passed",
+      "evidence": "real R key established and released camel_husk through the tagged server-side mount"
+    },
+    {
+      "test": "roster/cat",
+      "status": "passed",
+      "evidence": "real R key established and released cat through the tagged server-side mount"
+    },
+    {
+      "test": "roster/cave_spider",
+      "status": "passed",
+      "evidence": "real R key established and released cave_spider through the tagged server-side mount"
+    },
+    {
+      "test": "roster/chicken",
+      "status": "passed",
+      "evidence": "real R key established and released chicken through the tagged server-side mount"
+    },
+    {
+      "test": "roster/cod",
+      "status": "passed",
+      "evidence": "real R key established and released cod through the tagged server-side mount"
+    },
+    {
+      "test": "roster/copper_golem",
+      "status": "passed",
+      "evidence": "real R key established and released copper_golem through the tagged server-side mount"
+    },
+    {
+      "test": "roster/cow",
+      "status": "passed",
+      "evidence": "real R key established and released cow through the tagged server-side mount"
+    },
+    {
+      "test": "roster/creaking",
+      "status": "passed",
+      "evidence": "real R key established and released creaking through the tagged server-side mount"
+    },
+    {
+      "test": "roster/creeper",
+      "status": "passed",
+      "evidence": "real R key established and released creeper through the tagged server-side mount"
+    },
+    {
+      "test": "roster/dolphin",
+      "status": "passed",
+      "evidence": "real R key established and released dolphin through the tagged server-side mount"
+    },
+    {
+      "test": "roster/donkey",
+      "status": "passed",
+      "evidence": "real R key established and released donkey through the tagged server-side mount"
+    },
+    {
+      "test": "roster/drowned",
+      "status": "passed",
+      "evidence": "real R key established and released drowned through the tagged server-side mount"
+    },
+    {
+      "test": "roster/elder_guardian",
+      "status": "passed",
+      "evidence": "real R key established and released elder_guardian through the tagged server-side mount"
+    },
+    {
+      "test": "roster/enderman",
+      "status": "passed",
+      "evidence": "real R key established and released enderman through the tagged server-side mount"
+    },
+    {
+      "test": "roster/endermite",
+      "status": "passed",
+      "evidence": "real R key established and released endermite through the tagged server-side mount"
+    },
+    {
+      "test": "roster/ender_dragon",
+      "status": "passed",
+      "evidence": "real R key established and released ender_dragon through the tagged server-side mount"
+    },
+    {
+      "test": "roster/evoker",
+      "status": "passed",
+      "evidence": "real R key established and released evoker through the tagged server-side mount"
+    },
+    {
+      "test": "roster/fox",
+      "status": "passed",
+      "evidence": "real R key established and released fox through the tagged server-side mount"
+    },
+    {
+      "test": "roster/frog",
+      "status": "passed",
+      "evidence": "real R key established and released frog through the tagged server-side mount"
+    },
+    {
+      "test": "roster/ghast",
+      "status": "passed",
+      "evidence": "real R key established and released ghast through the tagged server-side mount"
+    },
+    {
+      "test": "roster/giant",
+      "status": "passed",
+      "evidence": "real R key established and released giant through the tagged server-side mount"
+    },
+    {
+      "test": "roster/glow_squid",
+      "status": "passed",
+      "evidence": "real R key established and released glow_squid through the tagged server-side mount"
+    },
+    {
+      "test": "roster/goat",
+      "status": "passed",
+      "evidence": "real R key established and released goat through the tagged server-side mount"
+    },
+    {
+      "test": "roster/guardian",
+      "status": "passed",
+      "evidence": "real R key established and released guardian through the tagged server-side mount"
+    },
+    {
+      "test": "roster/happy_ghast",
+      "status": "passed",
+      "evidence": "real R key established and released happy_ghast through the tagged server-side mount"
+    },
+    {
+      "test": "roster/hoglin",
+      "status": "passed",
+      "evidence": "real R key established and released hoglin through the tagged server-side mount"
+    },
+    {
+      "test": "roster/horse",
+      "status": "passed",
+      "evidence": "real R key established and released horse through the tagged server-side mount"
+    },
+    {
+      "test": "roster/husk",
+      "status": "passed",
+      "evidence": "real R key established and released husk through the tagged server-side mount"
+    },
+    {
+      "test": "roster/illusioner",
+      "status": "passed",
+      "evidence": "real R key established and released illusioner through the tagged server-side mount"
+    },
+    {
+      "test": "roster/iron_golem",
+      "status": "passed",
+      "evidence": "real R key established and released iron_golem through the tagged server-side mount"
+    },
+    {
+      "test": "roster/llama",
+      "status": "passed",
+      "evidence": "real R key established and released llama through the tagged server-side mount"
+    },
+    {
+      "test": "roster/magma_cube",
+      "status": "passed",
+      "evidence": "real R key established and released magma_cube through the tagged server-side mount"
+    },
+    {
+      "test": "roster/mooshroom",
+      "status": "passed",
+      "evidence": "real R key established and released mooshroom through the tagged server-side mount"
+    },
+    {
+      "test": "roster/mule",
+      "status": "passed",
+      "evidence": "real R key established and released mule through the tagged server-side mount"
+    },
+    {
+      "test": "roster/nautilus",
+      "status": "passed",
+      "evidence": "real R key established and released nautilus through the tagged server-side mount"
+    },
+    {
+      "test": "roster/ocelot",
+      "status": "passed",
+      "evidence": "real R key established and released ocelot through the tagged server-side mount"
+    },
+    {
+      "test": "roster/panda",
+      "status": "passed",
+      "evidence": "real R key established and released panda through the tagged server-side mount"
+    },
+    {
+      "test": "roster/parched",
+      "status": "passed",
+      "evidence": "real R key established and released parched through the tagged server-side mount"
+    },
+    {
+      "test": "roster/parrot",
+      "status": "passed",
+      "evidence": "real R key established and released parrot through the tagged server-side mount"
+    },
+    {
+      "test": "roster/phantom",
+      "status": "passed",
+      "evidence": "real R key established and released phantom through the tagged server-side mount"
+    },
+    {
+      "test": "roster/pig",
+      "status": "passed",
+      "evidence": "real R key established and released pig through the tagged server-side mount"
+    },
+    {
+      "test": "roster/piglin",
+      "status": "passed",
+      "evidence": "real R key established and released piglin through the tagged server-side mount"
+    },
+    {
+      "test": "roster/piglin_brute",
+      "status": "passed",
+      "evidence": "real R key established and released piglin_brute through the tagged server-side mount"
+    },
+    {
+      "test": "roster/pillager",
+      "status": "passed",
+      "evidence": "real R key established and released pillager through the tagged server-side mount"
+    },
+    {
+      "test": "roster/polar_bear",
+      "status": "passed",
+      "evidence": "real R key established and released polar_bear through the tagged server-side mount"
+    },
+    {
+      "test": "roster/pufferfish",
+      "status": "passed",
+      "evidence": "real R key established and released pufferfish through the tagged server-side mount"
+    },
+    {
+      "test": "roster/rabbit",
+      "status": "passed",
+      "evidence": "real R key established and released rabbit through the tagged server-side mount"
+    },
+    {
+      "test": "roster/ravager",
+      "status": "passed",
+      "evidence": "real R key established and released ravager through the tagged server-side mount"
+    }
+  ]
+}

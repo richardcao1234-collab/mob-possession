@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "scenarios": [
+    {
+      "name": "second_client_contention",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "name": "cross_dimension_restoration",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "name": "target_death_restoration",
+      "status": "passed",
+      "failure": null
+    },
+    {
+      "name": "real_client_disconnect_and_reacquisition",
+      "status": "passed",
+      "failure": null
+    }
+  ],
+  "error": null,
+  "runner": {
+    "started_at": "2026-11-29T08:38:15.993818+00:00",
+    "version": "26.3",
+    "client_names": [
+      "SessionAlpha",
+      "SessionBeta"
+    ],
+    "candidate_jar": "源码/dist/mob-possession-26.3-1.0.6.jar",
+    "run_directory": "验证/运行记录/26.3-session-e08bf03a",
+    "candidate_sha256": "0b31d6de9c2546c8c2167c6d5930dca26d785bb5350a3f1acb4db7da338c28a9",
+    "alpha_disconnect_requested_at": "2026-11-29T08:41:56.022183+00:00",
+    "alpha_exit_code": 143,
+    "status": "passed",
+    "finished_at": "2026-11-29T08:41:59.066523+00:00"
+  }
+}

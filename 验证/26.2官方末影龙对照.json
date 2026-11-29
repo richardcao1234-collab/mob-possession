@@ -1,0 +1,27 @@
+{
+  "started_at": "2026-11-29T08:34:31.066098+00:00",
+  "cases": [
+    {
+      "version": "26.2",
+      "jar": "https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-26.2-1.0.5.jar",
+      "run_directory": "验证/运行记录/26.2-e5b50331",
+      "input_transport": "Minecraft GLFW key callback",
+      "jar_sha256": "9ed8515dccaa092d65ec7c5addd8de8dbf62090cce44ac96140a521fd9efa4f1",
+      "server_connection": "passed",
+      "smoke": {
+        "possession": "passed",
+        "movement_blocks": 2.8884,
+        "position_mode_and_invulnerability_restored": true
+      },
+      "advanced": [
+        {
+          "test": "ender_dragon_fly_up",
+          "status": "failed",
+          "evidence": "ender_dragon did not rise with SPACE: dy=0.000"
+        }
+      ],
+      "status": "failed",
+      "error": "1 gameplay case(s) did not pass"
+    }
+  ]
+}

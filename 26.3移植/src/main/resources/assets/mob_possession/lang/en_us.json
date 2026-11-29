@@ -1,0 +1,11 @@
+{
+	"key.category.mob_possession.controls": "Mob Possession",
+	"key.mob_possession.possess": "Possess / Leave Mob",
+	"key.mob_possession.secondary_ability": "Secondary Mob Ability",
+	"message.mob_possession.no_target": "§cLook at a mob within 24 blocks",
+	"message.mob_possession.invalid_target": "§cThat target cannot be controlled",
+	"message.mob_possession.too_far": "§cThe target is too far away or obstructed",
+	"message.mob_possession.already_controlled": "§cThat mob is already being controlled",
+	"message.mob_possession.started": "§aPossessing: %s  §7(press R to leave)",
+	"message.mob_possession.stopped": "§ePossession ended"
+}

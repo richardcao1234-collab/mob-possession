@@ -4,9 +4,9 @@
 
 从生物视角直接控制 Minecraft 原版 Mob 的 Fabric 模组
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21%E2%80%9326.2-62B47A?style=flat-square)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21%E2%80%9326.3-62B47A?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Loader-Fabric-DBD0B4?style=flat-square)
-![Version](https://img.shields.io/badge/Mod_Version-1.0.5-4C8BF5?style=flat-square)
+![Version](https://img.shields.io/badge/Mod_Version-1.0.6-4C8BF5?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-21%20%7C%2025-E76F00?style=flat-square)
 ![License](https://img.shields.io/badge/License-MPL--2.0-blue?style=flat-square)
 
@@ -14,11 +14,11 @@
 
 Mob Possession 允许玩家附身到视线内的原版生物，从该生物的相机视角控制移动、跳跃、游泳、飞行、近战和专用能力，同时保留原版物理、碰撞、尺寸、属性、环境伤害与生物特性。附身期间会暂停该生物的主动 AI，避免它自行锁定或攻击其他生物。
 
-Minecraft Java 26.2 中注册的 **90 种 Mob 均可附身**。苦力怕、末影人、恶魂、凋灵、监守者、守卫者、唤魔者、Sulfur Cube 等生物还具有单独实现的主动能力。
+Minecraft Java 26.3 中注册的 **90 种 Mob** 已通过专用服务器逐种附身与解除测试。游戏版本覆盖 **1.21 至 26.3 的全部 17 个正式版**。
 
-> 当前推荐版本：所有支持的 Minecraft 版本均使用对应的 `1.0.5` JAR。同一个游戏实例中只能安装一个对应版本的 JAR。
+使用与你的 Minecraft 正式版精确对应的 **1.0.6** JAR。每个实例仅安装其中一份。[下载 1.0.6](https://github.com/richardcao1234-collab/mob-possession/releases/tag/v1.0.6)
 
-[功能亮点](#功能亮点) · [安装](#安装) · [版本选择](#版本选择) · [默认按键](#默认按键) · [远程瞄准](#远程瞄准) · [90 种生物手册](MOB_OPERATIONS_26.2.md) · [许可证](#许可证)
+[功能亮点](#功能亮点) · [安装](#安装) · [版本选择](#版本选择) · [默认按键](#默认按键) · [远程瞄准](#远程瞄准) · [90 种生物特性与 AI](<Minecraft Java 26.3 生物特性与 AI.md>) · [实机验收](实机验收.md) · [许可证](#许可证)
 
 ## 功能亮点
 
@@ -34,7 +34,7 @@ Minecraft Java 26.2 中注册的 **90 种 Mob 均可附身**。苦力怕、末�
 - 退出后恢复玩家原来的位置、视角、游戏模式、隐身和无敌状态。
 - 服务端验证距离、视线、目标状态和控制输入。
 - 一个生物同一时间只能由一名玩家控制。
-- 提供 Minecraft 1.21 至 26.2 的多个 Fabric 构建。
+- 提供 Minecraft 1.21 至 26.3 的 17 个 Fabric 构建。
 
 ## 安装
 
@@ -56,17 +56,27 @@ Minecraft Java 26.2 中注册的 **90 种 Mob 均可附身**。苦力怕、末�
 
 ## 版本选择
 
-| Minecraft | 直接下载 | Fabric Loader | Java |
+| Minecraft Java | 直接下载 | Fabric Loader | Java |
 |---|---|---:|---:|
-| 1.21–1.21.1 | [`mob-possession-1.21-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.2–1.21.3 | [`mob-possession-1.21.2-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.2-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.4 | [`mob-possession-1.21.4-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.4-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.5 | [`mob-possession-1.21.5-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.5-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.6–1.21.8 | [`mob-possession-1.21.8-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.8-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.9–1.21.10 | [`mob-possession-1.21.9-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.9-1.0.5.jar) | 0.16+ | 21+ |
-| 1.21.11 | [`mob-possession-1.21.11-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-1.21.11-1.0.5.jar) | 0.16+ | 21+ |
-| 26.1 | [`mob-possession-26.1-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-26.1-1.0.5.jar) | 0.19.3+ | 25+ |
-| 26.2 | [`mob-possession-26.2-1.0.5.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.5/mob-possession-26.2-1.0.5.jar) | 0.19.3+ | 25+ |
+| 1.21 | [`mob-possession-1.21-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.1 | [`mob-possession-1.21.1-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.1-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.2 | [`mob-possession-1.21.2-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.2-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.3 | [`mob-possession-1.21.3-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.3-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.4 | [`mob-possession-1.21.4-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.4-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.5 | [`mob-possession-1.21.5-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.5-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.6 | [`mob-possession-1.21.6-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.6-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.7 | [`mob-possession-1.21.7-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.7-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.8 | [`mob-possession-1.21.8-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.8-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.9 | [`mob-possession-1.21.9-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.9-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.10 | [`mob-possession-1.21.10-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.10-1.0.6.jar) | 0.16.0+ | 21+ |
+| 1.21.11 | [`mob-possession-1.21.11-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-1.21.11-1.0.6.jar) | 0.16.0+ | 21+ |
+| 26.1 | [`mob-possession-26.1-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-26.1-1.0.6.jar) | 0.19.3+ | 25+ |
+| 26.1.1 | [`mob-possession-26.1.1-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-26.1.1-1.0.6.jar) | 0.19.3+ | 25+ |
+| 26.1.2 | [`mob-possession-26.1.2-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-26.1.2-1.0.6.jar) | 0.19.3+ | 25+ |
+| 26.2 | [`mob-possession-26.2-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-26.2-1.0.6.jar) | 0.19.3+ | 25+ |
+| 26.3 | [`mob-possession-26.3-1.0.6.jar`](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/mob-possession-26.3-1.0.6.jar) | 0.19.5+ | 25+ |
+
+[SHA-256 校验清单](https://github.com/richardcao1234-collab/mob-possession/releases/download/v1.0.6/SHA256SUMS) · [安装与版本说明](安装与版本说明.md) · [构建说明](源码/README.md)
 
 ## 默认按键
 
@@ -116,11 +126,23 @@ Minecraft Java 26.2 中注册的 **90 种 Mob 均可附身**。苦力怕、末�
 
 ## 文档
 
+- [Minecraft 26.3 的 90 种生物特性和 AI](<Minecraft Java 26.3 生物特性与 AI.md>)
+- [原版特性审查](原版特性审查.md)
+- [17 个版本的实机验收与专项记录](实机验收.md)
+- [源码构建](源码/README.md)和[实机验证方法](验证/实机验证说明.md)
+
 - [Minecraft 26.2 全部 90 种生物操作与功能](MOB_OPERATIONS_26.2.md)
 - [Minecraft 26.2 生物注册表与覆盖审计](MOBS_26.2.md)
 - [开发变更记录](docs/changelog/)
 
 ## 版本变化
+
+### 1.0.6
+
+- 适配 Minecraft Java 26.3，并为 1.21 至 26.3 的 17 个正式版分别提供 JAR。
+- 修复末影龙的部位选取和飞行控制，恢复守卫者的激光、青蛙的捕食和青蛙与山羊落地后的长跳状态。
+- 修复犰狳在液体中的缩壳、蝙蝠倒挂后的起飞、两种鹦鹉螺的原版冲刺和末影人传送。
+- 补充源码、构建工具和实机测试记录。[详细验收](实机验收.md)
 
 ### 1.0.5
 
@@ -175,7 +197,7 @@ Minecraft Java 26.2 中注册的 **90 种 Mob 均可附身**。苦力怕、末�
 
 - 退出附身后，玩家返回附身前的位置，而不是目标生物的当前位置。
 - 附身会话只保存在内存中，服务器重启后不会恢复。
-- 1.0.5 会在附身期间暂停主动 Goal/Brain AI；少数直接写在实体普通 tick 中的特殊行为仍可能继续运行。
+- 附身期间暂停自主 Goal 和 Brain 行为。生物的环境反应、被动机制和部分实体阶段仍由原版代码处理。
 - 并非所有生物都有独立的右键或 `G` 能力；没有专用能力的生物仍支持移动和左键攻击。
 - 玩家、盔甲架、人体模型、载具、投射物和展示实体不继承 `Mob`，不属于可附身目标。
 

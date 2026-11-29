@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mob_possession",
+	"version": "1.0.5",
+	"name": "Mob Possession",
+	"description": "Possess and directly control vanilla mobs while preserving their physics and environmental traits.",
+	"authors": [
+		"Codex"
+	],
+	"license": "MPL-2.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.mobpossession.MobPossession"
+		],
+		"client": [
+			"dev.mobpossession.client.MobPossessionClient"
+		]
+	},
+	"mixins": [
+		"mob_possession.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.5",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

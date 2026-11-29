@@ -1,0 +1,47 @@
+{
+  "version": "26.3",
+  "jar": "源码/dist/mob-possession-26.3-1.0.6.jar",
+  "run_directory": "验证/运行记录/26.3-036ab035",
+  "input_transport": "Minecraft SDL KeyboardHandler",
+  "jar_sha256": "0b31d6de9c2546c8c2167c6d5930dca26d785bb5350a3f1acb4db7da338c28a9",
+  "server_connection": "passed",
+  "smoke": {
+    "possession": "passed",
+    "movement_blocks": 2.7452,
+    "position_mode_and_invulnerability_restored": true
+  },
+  "advanced": [
+    {
+      "test": "zombie_ai_pauses_and_resumes",
+      "status": "passed",
+      "evidence": "villager health remained 20.0f when possessed and became 17.0f after release"
+    },
+    {
+      "test": "sulfur_cube_absorb_and_eject",
+      "status": "passed",
+      "evidence": "right click absorbed blue ice into the native body slot; G ejected the same item"
+    },
+    {
+      "test": "armadillo_roll_water",
+      "status": "passed",
+      "evidence": "dry input rolled it up, entering water unrolled it, and wet input kept it idle"
+    },
+    {
+      "test": "frog_repeated_long_jump",
+      "status": "passed",
+      "evidence": "frog took off, landed, and repeated: horizontal distances [3.48, 3.9] blocks"
+    },
+    {
+      "test": "goat_repeated_long_jump",
+      "status": "passed",
+      "evidence": "goat took off, landed, and repeated: horizontal distances [4.44, 4.73] blocks"
+    },
+    {
+      "test": "two_client_owner_contention",
+      "status": "failed",
+      "evidence": "MobVerifier2 did not mount the tagged target after a real R key press"
+    }
+  ],
+  "status": "failed",
+  "error": "1 gameplay case(s) did not pass"
+}
